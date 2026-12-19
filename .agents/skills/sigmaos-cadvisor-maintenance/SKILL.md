@@ -1,6 +1,6 @@
 ---
 name: sigmaos-cadvisor-maintenance
-description: Maintain SigmaOS-cadvisor (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-cadvisor (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-cadvisor Maintenance & Parity Skill
