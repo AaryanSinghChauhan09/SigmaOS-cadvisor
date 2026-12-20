@@ -1,6 +1,6 @@
 # SigmaOS-cadvisor
 
-GitHub description is a placeholder; component scope remains unclassified.
+Runbook/plan executor CLI for SigmaOS — executes validated step plans fail-fast for ops/maintenance tasks.
 
 ## Overview
 
