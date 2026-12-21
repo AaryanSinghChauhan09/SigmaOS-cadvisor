@@ -1,6 +1,6 @@
 # SigmaOS-cadvisor
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Scaffold stub — consolidated into SigmaOS-metrics-collection
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~265 non-empty LOC
 - **Tests:** `tests/` present

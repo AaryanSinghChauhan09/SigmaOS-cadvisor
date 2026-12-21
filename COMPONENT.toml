@@ -3,7 +3,7 @@ name = "SigmaOS-cadvisor"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub — consolidated into SigmaOS-metrics-collection"
 upstream = []
 
 [contract]
