@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~265 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: regenerate agent skills and rules from canonical generator (2026-12-20)
+- **Last commit:** docs: replace placeholder descriptions with real component descriptions (2026-12-20)
 - **Working tree:** clean
 
 ## Connection status
