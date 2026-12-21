@@ -7,7 +7,7 @@ description = "Scaffold stub — consolidated into SigmaOS-metrics-collection"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-cadvisor"]
 depends_on = []
 
 [maturity]
