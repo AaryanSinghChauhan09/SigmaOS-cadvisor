@@ -1,6 +1,6 @@
 # SigmaOS-cadvisor Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Scaffold stub — consolidated into SigmaOS-metrics-collection
 
 ## Component contract
 
