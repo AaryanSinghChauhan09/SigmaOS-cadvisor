@@ -4,7 +4,7 @@ Runbook/plan executor CLI for SigmaOS — executes validated step plans fail-fas
 
 ## Overview
 
-`SigmaOS-cadvisor` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-cadvisor` — Scaffold stub — consolidated into SigmaOS-metrics-collection. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
