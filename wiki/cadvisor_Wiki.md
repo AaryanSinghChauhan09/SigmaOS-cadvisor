@@ -4,7 +4,7 @@ Scaffold stub — consolidated into SigmaOS-metrics-collection
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-cadvisor`
 - **Maturity:** Implemented
 - **Language:** rust
 
