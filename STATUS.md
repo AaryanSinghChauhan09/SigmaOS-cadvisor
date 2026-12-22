@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Runbook/plan executor CLI for SigmaOS — executes validated step plans fail-fast for ops/maintenance tasks.
+- **Description:** Scaffold stub — consolidated into SigmaOS-metrics-collection
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-cadvisor` · Version `0.1.0` · Kind `observability` · Category `Debugging`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
